@@ -25,8 +25,3 @@ ACHDocument document = ...;
 OutputStream os = ...;
 ach.write(document, os);
 ```
-## How to disable validations during document writing?
-```java
-ACH ach = new ACH()
-            .setFailWritingOnWrongValues(false);
-```
